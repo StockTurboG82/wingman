@@ -1,0 +1,367 @@
+/* WINGMAN data-core — content banks: QUOTES, PEP_TALKS, JOURNAL_PROMPTS, CONVO_STARTERS, TIPS */
+(function () {
+  'use strict';
+
+  window.DATA = Object.assign(window.DATA || {}, {
+
+    /* ---------------- QUOTES (≥100) — {text, author} ----------------
+       Only verified attributions; anything original is credited to 'Wingman'. */
+    QUOTES: [
+      /* — Marcus Aurelius — */
+      { text: 'Waste no more time arguing about what a good man should be. Be one.', author: 'Marcus Aurelius' },
+      { text: 'You have power over your mind — not outside events. Realize this, and you will find strength.', author: 'Marcus Aurelius' },
+      { text: 'The impediment to action advances action. What stands in the way becomes the way.', author: 'Marcus Aurelius' },
+      { text: 'If it is not right, do not do it; if it is not true, do not say it.', author: 'Marcus Aurelius' },
+      { text: 'Do every act of your life as though it were the very last act of your life.', author: 'Marcus Aurelius' },
+      { text: 'The best revenge is to be unlike him who performed the injury.', author: 'Marcus Aurelius' },
+      { text: 'Receive without pride, let go without attachment.', author: 'Marcus Aurelius' },
+      { text: 'Choose not to be harmed — and you won\'t feel harmed. Don\'t feel harmed — and you haven\'t been.', author: 'Marcus Aurelius' },
+      { text: 'It never ceases to amaze me: we all love ourselves more than other people, but care more about their opinion than our own.', author: 'Marcus Aurelius' },
+      { text: 'Think of yourself as dead. You have lived your life. Now take what\'s left and live it properly.', author: 'Marcus Aurelius' },
+      { text: 'At dawn, when you have trouble getting out of bed, tell yourself: I have to go to work — as a human being.', author: 'Marcus Aurelius' },
+      { text: 'Confine yourself to the present.', author: 'Marcus Aurelius' },
+      { text: 'A man\'s worth is no greater than the worth of his ambitions.', author: 'Marcus Aurelius' },
+      { text: 'It is not death that a man should fear, but he should fear never beginning to live.', author: 'Marcus Aurelius' },
+      { text: 'Be tolerant with others and strict with yourself.', author: 'Marcus Aurelius' },
+
+      /* — Seneca — */
+      { text: 'We suffer more often in imagination than in reality.', author: 'Seneca' },
+      { text: 'It is not that we have a short time to live, but that we waste a lot of it.', author: 'Seneca' },
+      { text: 'Difficulties strengthen the mind, as labor does the body.', author: 'Seneca' },
+      { text: 'No man was ever wise by chance.', author: 'Seneca' },
+      { text: 'Begin at once to live, and count each separate day as a separate life.', author: 'Seneca' },
+      { text: 'If a man knows not to which port he sails, no wind is favorable.', author: 'Seneca' },
+      { text: 'Sometimes even to live is an act of courage.', author: 'Seneca' },
+      { text: 'Fate leads the willing and drags along the reluctant.', author: 'Seneca' },
+      { text: 'The whole future lies in uncertainty: live immediately.', author: 'Seneca' },
+      { text: 'Associate with people who are likely to improve you.', author: 'Seneca' },
+      { text: 'He who is brave is free.', author: 'Seneca' },
+      { text: 'I will keep constant watch over myself and — most usefully — will put each day up for review.', author: 'Seneca' },
+
+      /* — Epictetus — */
+      { text: 'First say to yourself what you would be; and then do what you have to do.', author: 'Epictetus' },
+      { text: 'No man is free who is not master of himself.', author: 'Epictetus' },
+      { text: 'If you want to improve, be content to be thought foolish and stupid.', author: 'Epictetus' },
+      { text: 'Wealth consists not in having great possessions, but in having few wants.', author: 'Epictetus' },
+      { text: 'It is impossible for a man to learn what he thinks he already knows.', author: 'Epictetus' },
+      { text: 'Only the educated are free.', author: 'Epictetus' },
+      { text: 'Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are, and you will have a tranquil flow of life.', author: 'Epictetus' },
+      { text: 'Circumstances don\'t make the man; they only reveal him to himself.', author: 'Epictetus' },
+      { text: 'Don\'t explain your philosophy. Embody it.', author: 'Epictetus' },
+      { text: 'It\'s not what happens to you, but how you react to it that matters.', author: 'Epictetus' },
+      { text: 'Make the best use of what is in your power, and take the rest as it happens.', author: 'Epictetus' },
+
+      /* — Miyamoto Musashi — */
+      { text: 'Do nothing which is of no use.', author: 'Miyamoto Musashi' },
+      { text: 'Today is victory over yourself of yesterday; tomorrow is your victory over lesser men.', author: 'Miyamoto Musashi' },
+      { text: 'Accept everything just the way it is.', author: 'Miyamoto Musashi' },
+      { text: 'Do not regret what you have done.', author: 'Miyamoto Musashi' },
+      { text: 'Think lightly of yourself and deeply of the world.', author: 'Miyamoto Musashi' },
+      { text: 'The way is in training.', author: 'Miyamoto Musashi' },
+      { text: 'From one thing, know ten thousand things.', author: 'Miyamoto Musashi' },
+      { text: 'Perceive that which cannot be seen with the eye.', author: 'Miyamoto Musashi' },
+      { text: 'Never let yourself be saddened by a separation.', author: 'Miyamoto Musashi' },
+
+      /* — Bruce Lee — */
+      { text: 'I fear not the man who has practiced 10,000 kicks once, but I fear the man who has practiced one kick 10,000 times.', author: 'Bruce Lee' },
+      { text: 'Do not pray for an easy life, pray for the strength to endure a difficult one.', author: 'Bruce Lee' },
+      { text: 'Knowing is not enough, we must apply. Willing is not enough, we must do.', author: 'Bruce Lee' },
+      { text: 'Empty your mind. Be formless, shapeless, like water. Be water, my friend.', author: 'Bruce Lee' },
+      { text: 'A goal is not always meant to be reached; it often serves simply as something to aim at.', author: 'Bruce Lee' },
+      { text: 'Mistakes are always forgivable, if one has the courage to admit them.', author: 'Bruce Lee' },
+      { text: 'If you spend too much time thinking about a thing, you\'ll never get it done.', author: 'Bruce Lee' },
+      { text: 'As you think, so shall you become.', author: 'Bruce Lee' },
+      { text: 'Adapt what is useful, reject what is useless, and add what is specifically your own.', author: 'Bruce Lee' },
+      { text: 'To hell with circumstances; I create opportunities.', author: 'Bruce Lee' },
+
+      /* — Theodore Roosevelt — */
+      { text: 'Do what you can, with what you have, where you are.', author: 'Theodore Roosevelt' },
+      { text: 'It is not the critic who counts. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood.', author: 'Theodore Roosevelt' },
+      { text: 'Nothing in the world is worth having or worth doing unless it means effort, pain, difficulty.', author: 'Theodore Roosevelt' },
+      { text: 'Far and away the best prize that life has to offer is the chance to work hard at work worth doing.', author: 'Theodore Roosevelt' },
+      { text: 'Keep your eyes on the stars, and keep your feet on the ground.', author: 'Theodore Roosevelt' },
+      { text: 'The only man who never makes a mistake is the man who never does anything.', author: 'Theodore Roosevelt' },
+      { text: 'Get action. Do things; be sane; don\'t fritter away your time.', author: 'Theodore Roosevelt' },
+
+      /* — Muhammad Ali — */
+      { text: 'I hated every minute of training, but I said, "Don\'t quit. Suffer now and live the rest of your life as a champion."', author: 'Muhammad Ali' },
+      { text: 'He who is not courageous enough to take risks will accomplish nothing in life.', author: 'Muhammad Ali' },
+      { text: 'Don\'t count the days; make the days count.', author: 'Muhammad Ali' },
+      { text: 'It\'s the repetition of affirmations that leads to belief. And once that belief becomes a deep conviction, things begin to happen.', author: 'Muhammad Ali' },
+      { text: 'Service to others is the rent you pay for your room here on earth.', author: 'Muhammad Ali' },
+      { text: 'Float like a butterfly, sting like a bee.', author: 'Muhammad Ali' },
+      { text: 'I am the greatest. I said that even before I knew I was.', author: 'Muhammad Ali' },
+      { text: 'A man who views the world the same at fifty as he did at twenty has wasted thirty years of his life.', author: 'Muhammad Ali' },
+      { text: 'The fight is won or lost far away from witnesses — behind the lines, in the gym, and out there on the road, long before I dance under those lights.', author: 'Muhammad Ali' },
+
+      /* — Wingman originals — */
+      { text: 'Nobody\'s coming to save you. Good — you were built for the rescue mission anyway.', author: 'Wingman' },
+      { text: 'The gym doesn\'t care how you feel. Show up anyway. Feelings follow action, not the other way around.', author: 'Wingman' },
+      { text: 'You don\'t need more motivation. You need fewer excuses on the flight deck.', author: 'Wingman' },
+      { text: 'Confidence isn\'t loud. It\'s the quiet certainty of a man who keeps promises to himself.', author: 'Wingman' },
+      { text: 'Every rep you skip votes for the man you don\'t want to be.', author: 'Wingman' },
+      { text: 'Talk less about the plan. Let the results give the briefing.', author: 'Wingman' },
+      { text: 'Rejection is proof you made an attempt. Regret is proof you didn\'t.', author: 'Wingman' },
+      { text: 'Hard days build the man easy days get to enjoy.', author: 'Wingman' },
+      { text: 'You can\'t hate yourself into discipline, but you can respect yourself into it.', author: 'Wingman' },
+      { text: 'Standards are what you do when motivation doesn\'t show up for duty.', author: 'Wingman' },
+      { text: 'Comparison is checking another man\'s fuel gauge while your own tank runs dry.', author: 'Wingman' },
+      { text: 'The strongest move in any room is being unshaken by who\'s in it.', author: 'Wingman' },
+      { text: 'Approach the day like a mission: brief, execute, debrief. No drama in between.', author: 'Wingman' },
+      { text: 'A streak is just self-respect made visible.', author: 'Wingman' },
+      { text: 'Fear is the co-pilot who never gets the controls.', author: 'Wingman' },
+      { text: 'Do it tired. Do it scared. Do it badly if you must. Just do it today.', author: 'Wingman' },
+      { text: 'Your future self is reading the logbook. Give him something to salute.', author: 'Wingman' },
+      { text: 'Small daily wins compound like interest. Miss a day and you\'re borrowing from tomorrow.', author: 'Wingman' },
+      { text: 'You\'re not behind. You\'re at the start line of the only race that counts — you versus yesterday.', author: 'Wingman' },
+      { text: 'Charm fades by midnight. Character reports for duty at dawn.', author: 'Wingman' },
+      { text: 'The man who owns his mornings rarely apologizes for his life.', author: 'Wingman' },
+      { text: 'Say less, lift more, sleep early, call your mother.', author: 'Wingman' },
+      { text: 'Discomfort is tuition. Pay it daily, or pay regret\'s interest later.', author: 'Wingman' },
+      { text: 'Quitting is a habit too. Break it before it breaks you.', author: 'Wingman' },
+      { text: 'Be the calmest man in the room. Everyone\'s watching the one who isn\'t rattled.', author: 'Wingman' },
+      { text: 'You want respect? Deliver on the smallest promises first. That\'s where trust is built.', author: 'Wingman' },
+      { text: 'The scale, the bank account, the mirror — they\'re not judging you. They\'re reporting. Adjust course.', author: 'Wingman' },
+      { text: 'A man with a mission doesn\'t have time to be offended.', author: 'Wingman' },
+      { text: 'Stop rehearsing the conversation. Walk over and have it.', author: 'Wingman' },
+      { text: 'Your word is your wingman. Break it to yourself and you fly alone.', author: 'Wingman' },
+      { text: 'Nobody remembers the guy who almost tried.', author: 'Wingman' }
+    ],
+
+    /* ---------------- PEP_TALKS (≥25) — direct, brotherly ---------------- */
+    PEP_TALKS: [
+      'You don\'t have to want to go to the gym. You just have to put your shoes on and get out the door. Motivation shows up around the second set — it always does. Go collect it.',
+      'Dreading the workout? Good. That dread is the first weight your discipline lifts today. The warm-up starts the moment you stand up.',
+      'That room full of strangers isn\'t judging you — they\'re all busy worrying about themselves. Walk in, find one person, ask one question. That\'s the whole mission.',
+      'Your heart pounding before you say hello isn\'t weakness — it\'s fuel arriving. Every man you admire feels the same thing and moves anyway. Move.',
+      'She said no. That stings, and it\'s supposed to. But you did the thing most men only rehearse in their heads, and that courage compounds. Log it as a rep and stand tall.',
+      'Rejection isn\'t a verdict on your worth — it\'s one data point from one person on one day. You don\'t fold a whole hand over one card. Next round.',
+      'You missed a few days. That\'s a stumble, not a crash. The streak was never the point — the man who restarts is. Restart today, not Monday.',
+      'One skipped habit doesn\'t define you, but the story you tell yourself about it might. Skip the guilt spiral. Do the next right thing in the next ten minutes.',
+      'His highlight reel versus your behind-the-scenes is a rigged fight — refuse it. The only fair comparison is you against last week\'s you. Run that scoreboard instead.',
+      'Somebody will always be bigger, richer, further along. So what? You\'re not flying his mission. Eyes on your own instruments.',
+      'New week, clean slate. You don\'t need a perfect week — you need a decent Monday. Win the first morning and let momentum carry the rest.',
+      'Forget what last week was. The logbook has a fresh page and it doesn\'t care about your history — only your next entry. Write a good one today.',
+      'The plateau is where most men quit, which is exactly why it\'s where you pull ahead. Nothing is broken — you\'re consolidating. Keep showing up and the jump will look sudden to everyone but you.',
+      'Progress isn\'t a straight line; it\'s stairs with long landings. You\'re standing on a landing right now. The next stair only appears to men who keep climbing.',
+      'It\'s over, and it hurts because it mattered. Feel it — then channel it. Train harder, sleep more, call your friends, build something. Six months from now you\'ll be glad you turned pain into fuel instead of texts you\'d regret.',
+      'Don\'t text her. Text your gym partner instead. The best version of you gets built in exactly this kind of fire, and heartbreak makes surprisingly good kindling.',
+      'Feel like a fraud? That\'s the feeling of operating above your old altitude. Actual frauds never worry about being frauds — they never feel the stretch. You\'re just new at this level. Stay.',
+      'Everyone in that room learned on the job, same as you\'re doing now. Competence comes from reps, not from a certificate of feeling ready. Take the rep.',
+      'The task isn\'t hard — starting is. So shrink the start: two minutes, worst part first, phone in another room. Momentum handles the rest. It always has.',
+      'You\'ve already spent more energy avoiding it than it takes to do it. That\'s the tax of delay, and it compounds hourly. Pay the principal now — start ugly, fix it later.',
+      'Tired is a condition, not a verdict. Some of your best sessions will be the ones you almost skipped. Show up at 70% — it beats 0% every single time.',
+      'Running on fumes? Fine. Scale it down, don\'t shut it down. Ten honest minutes tonight keeps the habit alive, and the habit is worth more than any single workout.',
+      'You already know what you should do — you\'ve known all day. The gap between knowing and doing is where self-respect lives. Close it before dinner.',
+      'Nobody claps when you keep a small promise to yourself, and nobody will clap for most of what builds your life. Do it anyway. The applause you\'re really after comes from the mirror.',
+      'Confidence isn\'t a prerequisite; it\'s a receipt. You get it after the brave thing, not before. Stop waiting for it to board first.',
+      'Keep the small promises — the alarm, the walk, the glass of water. A man who trusts himself with the small stuff starts betting on himself for the big stuff.',
+      'Today got away from you. That happens to every man who\'s attempting anything. Salvage one win before bed — a clean kitchen, ten push-ups, one journal line — and you land the day on your terms.',
+      'Put the phone down. That feed is a slot machine that pays out in envy. Your real life is the only screen where your input changes the outcome.'
+    ],
+
+    /* ---------------- JOURNAL_PROMPTS (≥40) ---------------- */
+    JOURNAL_PROMPTS: [
+      'What did you avoid today, and what did it cost you?',
+      'What would the man you want to become have done differently today?',
+      'What are you tolerating right now that you shouldn\'t be?',
+      'What\'s the hard conversation you\'re postponing? Write its first sentence.',
+      'Where did you keep your word today — and where did you break it?',
+      'What drained you today that you could remove tomorrow?',
+      'What did you do today that your future self will thank you for?',
+      'If your habits stayed exactly as they are, where will you be in five years? Are you good with that?',
+      'What fear did you obey today?',
+      'Who in your life makes you better? When did you last tell them?',
+      'What are you proud of that you never talk about?',
+      'What excuse have you used more than three times this month?',
+      'What would you attempt this year if you knew nobody would laugh?',
+      'What does being a man mean to you — in your own words, not your father\'s or the internet\'s?',
+      'Where are you performing instead of being honest?',
+      'What compliment do you have trouble accepting? Why?',
+      'What\'s one thing you did today purely for someone else?',
+      'What is your body telling you lately that you\'ve been ignoring?',
+      'What money decision from this month would you redo?',
+      'When did you last feel truly confident? What were you doing?',
+      'What\'s the smallest habit that would change your life if you did it daily?',
+      'Whose approval are you still chasing? What would happen if you stopped?',
+      'What made you angry this week? What\'s the real thing underneath the anger?',
+      'What would you tell your 18-year-old self about the years since?',
+      'Which relationship needs ten more minutes of your effort per week?',
+      'What are you doing when time disappears? How do you get more of that?',
+      'What did you learn this week that you didn\'t know last week?',
+      'What do you complain about that you have the power to change?',
+      'If today was a training day, what was the lesson?',
+      'What boundary do you need to set — and with whom?',
+      'What are you consuming — feeds, shows, news — that\'s shaping you in ways you don\'t like?',
+      'What\'s a promise you can make yourself right now and keep for 48 hours?',
+      'Where were you brave today, even in a small way?',
+      'What\'s the one thing that, if done tomorrow, makes the day a win?',
+      'What are you grateful for that you had to work for?',
+      'Who do you envy — and what does that tell you about what you actually want?',
+      'What did you say yes to recently that should have been a no?',
+      'What part of your daily routine is really just hiding?',
+      'When did you last do something for the first time? What\'s next?',
+      'What would your closest friend say is your blind spot?',
+      'What\'s one thing about your health you know you should address this month?',
+      'What stress are you carrying that isn\'t yours to carry?',
+      'If you had to cut half of what you do each day, what would survive the cut?',
+      'What win from today deserves to be written down so you don\'t forget it happened?'
+    ],
+
+    /* ---------------- CONVO_STARTERS (≥50) — {context, text}
+       context: 'gym'|'work'|'party'|'date'|'anywhere'|'online' ---------------- */
+    CONVO_STARTERS: [
+      /* gym */
+      { context: 'gym', text: 'How many sets do you have left? No rush — I can work in or come back.' },
+      { context: 'gym', text: 'Your form on those is solid — did a coach teach you that, or trial and error?' },
+      { context: 'gym', text: 'Do you know if this rack is free? I always feel like I\'m stealing someone\'s bar.' },
+      { context: 'gym', text: 'You train here every morning? I\'m trying to figure out when the quiet hours are.' },
+      { context: 'gym', text: 'That\'s a serious pace on the treadmill. Training for something?' },
+      { context: 'gym', text: 'Mind giving me a spot for one set? I\'ll return the favor.' },
+      { context: 'gym', text: 'What do you think of the new equipment they put in — upgrade or downgrade?' },
+      { context: 'gym', text: 'I keep seeing you show up consistently — honestly, it\'s motivating. What keeps you coming back?' },
+      { context: 'gym', text: 'Any chance you know a good stretch for tight shoulders? Mine are wrecked from desk work.' },
+
+      /* work */
+      { context: 'work', text: 'How\'d you end up in this line of work? Everybody\'s got a weird origin story.' },
+      { context: 'work', text: 'What are you working on this week that you\'re actually excited about?' },
+      { context: 'work', text: 'You always seem calm under deadline. What\'s the secret?' },
+      { context: 'work', text: 'Any lunch spots around here worth the walk? I\'m in a rut.' },
+      { context: 'work', text: 'If you weren\'t doing this job, what would you be doing?' },
+      { context: 'work', text: 'How was your weekend — did you actually unplug, or did the inbox win?' },
+      { context: 'work', text: 'I caught your presentation — the rollout part was sharp. How long did that take to put together?' },
+      { context: 'work', text: 'What\'s the best piece of career advice anyone\'s ever given you?' },
+      { context: 'work', text: 'You mentioned you were traveling — where\'d you go? Worth it?' },
+
+      /* party */
+      { context: 'party', text: 'How do you know the host? I need the abridged version of the backstory.' },
+      { context: 'party', text: 'I\'m doing a lap and meeting people I don\'t know yet — what\'s your story?' },
+      { context: 'party', text: 'Rate the playlist so far. Be honest.' },
+      { context: 'party', text: 'What\'s keeping you busy these days — work, projects, hobbies?' },
+      { context: 'party', text: 'You looked like you were having the best conversation in the room. What did I miss?' },
+      { context: 'party', text: 'I\'ll take a recommendation — best thing on that snack table?' },
+      { context: 'party', text: 'What\'s the best event you\'ve been to this year? I\'m building a list.' },
+      { context: 'party', text: 'Settle a debate for us — is a hot dog a sandwich?' },
+      { context: 'party', text: 'What\'s your summer looking like? Anything you\'re counting down to?' },
+
+      /* date */
+      { context: 'date', text: 'What\'s something you\'re into that most people wouldn\'t guess about you?' },
+      { context: 'date', text: 'Best meal you\'ve ever had — where were you, and who cooked it?' },
+      { context: 'date', text: 'What does a perfect Saturday look like for you, start to finish?' },
+      { context: 'date', text: 'What\'s something you\'ve changed your mind about in the last few years?' },
+      { context: 'date', text: 'If work and money were handled, what would you spend a year doing?' },
+      { context: 'date', text: 'Who\'s the most interesting person in your family?' },
+      { context: 'date', text: 'What\'s a small thing that instantly makes your day better?' },
+      { context: 'date', text: 'What were you like at 15? I\'ll trade you my most embarrassing phase.' },
+      { context: 'date', text: 'What\'s on your list this year — places, goals, anything?' },
+
+      /* anywhere */
+      { context: 'anywhere', text: 'Quick opinion — I\'m stuck between these two. Which one would you grab?' },
+      { context: 'anywhere', text: 'That\'s a great jacket. Where\'d you find it?' },
+      { context: 'anywhere', text: 'You seem like a local — what\'s actually good around here?' },
+      { context: 'anywhere', text: 'Is that book any good? I keep seeing it everywhere.' },
+      { context: 'anywhere', text: 'This line is a commitment. What are you here for that\'s worth the wait?' },
+      { context: 'anywhere', text: 'That dog is the happiest creature I\'ve seen all week. What\'s their name?' },
+      { context: 'anywhere', text: 'You\'re the first person smiling in this whole place — good news or good coffee?' },
+      { context: 'anywhere', text: 'I\'m new to the area — if you had one restaurant recommendation, what would it be?' },
+      { context: 'anywhere', text: 'Did they seriously just run out of the good pastries? Tell me there\'s a backup plan.' },
+
+      /* online */
+      { context: 'online', text: 'The hiking photo — planned trip, or a spontaneous "let\'s see where this trail goes" situation?' },
+      { context: 'online', text: 'Your bio actually made me smile, which puts you in the top 1% of this app. What\'s the story behind it?' },
+      { context: 'online', text: 'Two truths and a lie — go. I\'ll guess the lie, then it\'s my turn.' },
+      { context: 'online', text: 'You strike me as someone with a strong opinion on breakfast food. Defend your favorite.' },
+      { context: 'online', text: 'What\'s the best thing that happened to you this week? I\'m collecting good news.' },
+      { context: 'online', text: 'If your camera roll is mostly food, sunsets, or your dog — which is it? Mine would incriminate me instantly.' },
+      { context: 'online', text: 'Important first question: coffee shop date, or a walk somewhere with a view?' },
+      { context: 'online', text: 'I have a feeling we\'d either agree on everything or debate happily for hours. Which do you predict?' },
+      { context: 'online', text: 'What\'s something you\'re weirdly good at that never comes up in conversation?' }
+    ],
+
+    /* ---------------- TIPS (≥64) — {category, text}
+       category: 'body-language'|'style'|'grooming'|'dating'|'social'|'texting'|'confidence'|'finance' ---------------- */
+    TIPS: [
+      /* body-language */
+      { category: 'body-language', text: 'Uncross your arms and keep your hands visible — closed posture reads as nervous, open posture reads as trustworthy.' },
+      { category: 'body-language', text: 'Walk 10% slower than feels natural. Rushed movement signals anxiety; unhurried movement signals composure.' },
+      { category: 'body-language', text: 'When you greet someone, plant your feet and square your shoulders toward them. A half-turned body says half-interested.' },
+      { category: 'body-language', text: 'Hold eye contact just long enough to register their eye color — enough to connect, never enough to stare.' },
+      { category: 'body-language', text: 'Stop adjusting your hair, phone, and watch in public. Fidgeting leaks nervous energy; stillness projects calm.' },
+      { category: 'body-language', text: 'Sit like you belong: back against the chair, shoulders open, both feet planted. Perching on the edge reads as ready to flee.' },
+      { category: 'body-language', text: 'Nod slowly when listening — rapid nodding says "hurry up," slow nodding says "I\'m with you."' },
+      { category: 'body-language', text: 'Before you enter any room, exhale fully and drop your shoulders away from your ears. Tension is contagious — so is ease.' },
+      { category: 'body-language', text: 'Smile as you approach, not after you arrive. People form their read on you while you\'re still walking over.' },
+
+      /* style */
+      { category: 'style', text: 'Fit beats brand every time. A $30 shirt that fits your shoulders looks better than a $200 one that doesn\'t.' },
+      { category: 'style', text: 'Find a tailor. Hemming pants or slimming a shirt costs about $20 and quietly upgrades everything you own.' },
+      { category: 'style', text: 'Build around navy, gray, white, and olive first — they all match each other, so getting dressed becomes automatic.' },
+      { category: 'style', text: 'People notice shoes more than you think. Keep two pairs clean and current: one white sneaker, one leather boot or loafer.' },
+      { category: 'style', text: 'When in doubt, dress one notch above the occasion. Overdressed reads as intentional; underdressed reads as careless.' },
+      { category: 'style', text: 'Buy shirts for your neck and shoulders, not to hide your stomach. Extra fabric adds weight; a proper fit doesn\'t.' },
+      { category: 'style', text: 'One statement piece per outfit, maximum — a bold watch, a strong jacket, or standout shoes. Two or more compete.' },
+      { category: 'style', text: 'Sort your wardrobe once a season: anything stained, stretched, or unworn for a year goes. A smaller closet of things that fit beats a full one that doesn\'t.' },
+
+      /* grooming */
+      { category: 'grooming', text: 'Get a haircut every 3-4 weeks, not when it "gets bad." The week after a cut is your best-looking week — schedule more of those.' },
+      { category: 'grooming', text: 'Clean up your own neckline with a trimmer between cuts — a crisp neck makes a grown-out haircut look deliberate.' },
+      { category: 'grooming', text: 'Moisturizer with SPF every morning takes 20 seconds and is the single highest-leverage skincare habit a man can have.' },
+      { category: 'grooming', text: 'Check eyebrows, ears, and nose for stray hairs once a week. People notice; nobody will ever tell you.' },
+      { category: 'grooming', text: 'Two sprays of fragrance on skin — chest or neck, not clothes. If people smell you from across the room, that\'s a warning, not a compliment.' },
+      { category: 'grooming', text: 'Brush twice, floss at night, scrape your tongue in the morning. Fresh breath is a social superpower and its absence is a dealbreaker.' },
+      { category: 'grooming', text: 'Keep your nails short and clean — your hands are on display in every conversation, meal, and handshake.' },
+      { category: 'grooming', text: 'If you grow a beard, own the maintenance: line it up weekly and oil it daily. If it\'s still patchy after eight honest weeks, shave clean with confidence.' },
+
+      /* dating */
+      { category: 'dating', text: 'Plan the first date fully: one venue, one backup, a start time and an end time. Decisiveness is attractive; "whatever you want" is not.' },
+      { category: 'dating', text: 'Keep first dates to 60-90 minutes over coffee or drinks. Leaving on a high note beats an awkward fade-out — "this was great, let\'s do it again."' },
+      { category: 'dating', text: 'Ask follow-ups on her answers instead of firing new questions. "Wait, how did that happen?" builds connection faster than an interview.' },
+      { category: 'dating', text: 'Compliment choices, not just looks — her pick of venue, the story she told, how she handled something. It shows you\'re paying attention to her, not just at her.' },
+      { category: 'dating', text: 'Phone face-down and silent for the entire date. Undivided attention is the rarest thing she\'ll get all week.' },
+      { category: 'dating', text: 'If you like her, say so plainly at the end: "I like you — I\'d love to see you again." Ambiguity feels safe but reads as disinterest.' },
+      { category: 'dating', text: 'If you did the inviting, handle the check smoothly — no commentary, no fumbling. If she insists on contributing, let her get the next one and use it to book date two.' },
+      { category: 'dating', text: 'A no or a fade means next, not negotiate. Taking rejection with grace costs nothing and confirms you\'re a solid, safe man.' },
+
+      /* social */
+      { category: 'social', text: 'Lock in names by using them once right after the introduction: "Good to meet you, Marcus." Saying it writes it into memory.' },
+      { category: 'social', text: 'Be the one who introduces people to each other: "Dan, meet Sarah — she climbs too." Connectors become the center of every room.' },
+      { category: 'social', text: 'Ask questions that need stories, not stats. "What\'s keeping you busy lately?" beats "What do you do?"' },
+      { category: 'social', text: 'When someone shares good news, match their energy and add 10%. People remember who celebrated with them.' },
+      { category: 'social', text: 'Host something small every month or two — poker, a cookout, the game. The man who gathers people never lacks for friends.' },
+      { category: 'social', text: 'Text one friend a day with zero agenda — a memory, a congrats, a "this made me think of you." Friendships die of silence, not conflict.' },
+      { category: 'social', text: 'In group conversations, pull in the quiet person: "What do you think, Alex?" Everyone notices the man who notices everyone.' },
+      { category: 'social', text: 'Leave gatherings 15 minutes before you\'re tired of them. Exit on a high note and people remember you at your best.' },
+
+      /* texting */
+      { category: 'texting', text: 'Reply when you see it or when you genuinely can — the "wait three hours" game builds anxiety, not attraction. Confidence is being unbothered, not unavailable.' },
+      { category: 'texting', text: 'Roughly match message length. Walls of text against one-word replies means slow down; one-word replies to her paragraphs means step up.' },
+      { category: 'texting', text: 'End conversations while they\'re still fun: "Alright, heading to the gym — talk tonight." Leave them wanting more.' },
+      { category: 'texting', text: 'Text is for logistics and light sparks; calls and in-person are for real conversations. Don\'t have big talks through a keyboard.' },
+      { category: 'texting', text: 'Reread once before sending and delete the hedges — "just," "maybe," "if you want," the padding "haha." Say the thing.' },
+      { category: 'texting', text: 'Send specific invitations, not vague feelers. "Tuesday, 7pm, that taco place on 5th?" beats "we should hang out sometime."' },
+      { category: 'texting', text: 'If a text could be read two ways, assume it\'ll be read the wrong one. Sarcasm and big feelings travel by voice, not thumbs.' },
+      { category: 'texting', text: 'Double-texting once is fine and human. Triple-texting into silence is not — put the phone down and go live your day.' },
+
+      /* confidence */
+      { category: 'confidence', text: 'Keep a wins file on your phone — every compliment, milestone, and finished project. Read it before big moments; evidence beats affirmations.' },
+      { category: 'confidence', text: 'Do one slightly uncomfortable thing daily — a cold call, a PR attempt, a hello to a stranger. Confidence is a callus built by friction.' },
+      { category: 'confidence', text: 'Prepare openings, not scripts. Knowing your first sentence — in a meeting, an approach, a negotiation — carries you past the hardest part.' },
+      { category: 'confidence', text: 'When nerves hit, stand taller and speak 20% slower. Your body can convince your mind it\'s calm before your mind agrees.' },
+      { category: 'confidence', text: 'Stop apologizing for existing: "sorry, quick question" becomes "quick question." Save real apologies for real mistakes so they mean something.' },
+      { category: 'confidence', text: 'Make promises to yourself so small they\'re unbreakable — ten push-ups, one page, a two-minute tidy. Self-trust compounds from kept promises, not big talk.' },
+      { category: 'confidence', text: 'When you get a compliment, say "thank you" and stop. Deflecting doesn\'t read as humble — it reads as not believing it, and it teaches people to stop offering.' },
+      { category: 'confidence', text: 'Before a hard conversation, write down the one outcome you want. A man who knows his objective doesn\'t get pushed around by the mood of the room.' },
+      { category: 'confidence', text: 'Record yourself talking for 60 seconds once a week. You\'ll fix your pacing, filler words, and posture faster than any book can teach you.' },
+
+      /* finance */
+      { category: 'finance', text: 'Automate a transfer to savings on payday — even $50. Money you never see is money you never miss, and the habit matters more than the amount.' },
+      { category: 'finance', text: 'Track every expense for one month, once. You can\'t command a budget you\'ve never actually seen.' },
+      { category: 'finance', text: 'Build a $1,000 starter emergency fund before anything else. It converts crises into inconveniences.' },
+      { category: 'finance', text: 'Cancel one subscription today and audit the rest quarterly — subscription creep is the quietest leak in your budget.' },
+      { category: 'finance', text: 'Use the 48-hour rule on any purchase over $100: still want it in two days, buy it guilt-free. Most wants expire within 24.' },
+      { category: 'finance', text: 'Capture the full employer retirement match if you have one — leaving it on the table is refusing a raise.' },
+      { category: 'finance', text: 'When you get a raise, bank half the difference before your lifestyle notices. Lifestyle creep eats more raises than inflation does.' },
+      { category: 'finance', text: 'Know the four numbers that run your life — income, fixed costs, savings rate, debt interest — and review them monthly like a preflight check.' }
+    ]
+  });
+})();
